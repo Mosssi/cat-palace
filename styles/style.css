@@ -1,0 +1,19 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+}
+
+.header{
+    background-color: azure;
+    padding:32px;
+}
+
+.header__title{
+    color:green;
+    font-size: 4rem;
+    margin: 0;
+    text-align: center;
+}
